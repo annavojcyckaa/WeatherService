@@ -1,2 +1,14 @@
+#include "JsonService.h"
 #include <iostream>
-int main() {std::cout << "Hello"; return 0;}
+
+int main()
+{
+ try{
+    jsonService js;
+    Weather w=js.getweather("weather.json");
+    w.print();
+ }
+ catch(const std::exception& e){
+    ctd::cerr<<"Ошибка "<< e.what() << std::endl;
+ }
+}
