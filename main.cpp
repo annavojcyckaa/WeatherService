@@ -1,11 +1,11 @@
-#include "JsonService.h"
+#include "XmlService.h"
 #include <iostream>
 
 int main()
 {
  try{
-    jsonService js;
-    Weather w=js.getweather("weather.json");
+    XmlService xs;
+    Weather w=xs.getweather("weather.xml");
     w.print();
  }
  catch(const std::exception& e){
